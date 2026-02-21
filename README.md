@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+IT professional specializing in system management, technical support, and delivering reliable technology solutions. Passionate about solving problems and improving efficiency through technology.
 <!--
 **Andrewpeterson72/Andrewpeterson72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
